@@ -4,4 +4,5 @@ git is a version control system.
 。。
 管理修改
 寻找新路子
-create a new branch is quick & simple.
+create a new branch is quick and simple.
+
